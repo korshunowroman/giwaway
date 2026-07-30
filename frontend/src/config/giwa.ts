@@ -9,7 +9,7 @@ export const giwaSepolia = defineChain({
 });
 
 // GiwaRaffle
-export const CONTRACT_ADDRESS = "0xF432a7725091C331C38912FB0e1Eaa0434e46102" as const;
+export const CONTRACT_ADDRESS = "0xEE0F6Ffe84aa12dC2e02B00f391aDf6Bb546bea1" as const;
 
 // AgentPay
 export const REGISTRY_ADDRESS = "0x4F14CD08713c2dc31bBAFeA347eF26391f065f73" as const;
