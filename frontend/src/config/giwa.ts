@@ -8,6 +8,6 @@ export const giwaSepolia = defineChain({
   blockExplorers: { default: { name: "GIWA Explorer", url: "https://sepolia-explorer.giwa.io" } },
 });
 
-export const CONTRACT_ADDRESS = "0x05c28FCa14E2d8fc014a79186130c5668f46f9e3" as const;
+export const CONTRACT_ADDRESS = "0xF432a7725091C331C38912FB0e1Eaa0434e46102" as const;
 export const EXPLORER_URL = "https://sepolia-explorer.giwa.io";
 export function getExplorerTxUrl(txHash: string) { return `${EXPLORER_URL}/tx/${txHash}`; }
